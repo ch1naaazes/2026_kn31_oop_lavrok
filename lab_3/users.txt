@@ -1,0 +1,4 @@
+User #1: Bohdan (bohdan@itcollege.edu.ua) | Кількість букв: 6
+User #2: Marta (marta@itcollege.edu.ua) | Кількість букв: 5
+User #4: Anonymous (anonymous@itcollege.edu.ua) | Кількість букв: 9
+User #5: Olexandr (olexandr@itcollege.edu.ua) | Кількість букв: 8
